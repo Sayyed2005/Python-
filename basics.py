@@ -15,3 +15,9 @@ def maths():
  print(x+12) 
 maths() 
 print(x+34)
+python = "Hard" 
+def value(): 
+ global python 
+ python= "Easy" 
+value() 
+print(python)
