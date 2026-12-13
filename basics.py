@@ -9,3 +9,9 @@ def myFunction():
  name="Skynet"
  print(name) 
 myFunction()
+def maths(): 
+ global x
+ x=14
+ print(x+12) 
+maths() 
+print(x+34)
